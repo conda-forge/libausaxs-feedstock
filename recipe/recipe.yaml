@@ -27,7 +27,7 @@ source:
     file_name: dlib-LICENSE.txt
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
