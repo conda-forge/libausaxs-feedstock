@@ -1,5 +1,5 @@
 context:
-  version: "1.3.0"
+  version: "1.3.10"
 
 package:
   name: libausaxs
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/AUSAXS/AUSAXS/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: de338b5c00a86b57cfd8dccb8e34cfcc816952c85048691cad6c7682b4f03cba
+    sha256: 459acf674eef04730b194254f59e5d8adf7791c85499e485b227af1b2e3a2ae1
     patches:
       # Make the Windows static-runtime linkage (/MT, -static) optional so the conda build
       # can link the dynamic MSVC runtime, matching the dlib-cpp and libcurl DLLs.
@@ -27,7 +27,7 @@ source:
     file_name: dlib-LICENSE.txt
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
